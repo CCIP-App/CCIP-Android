@@ -13,8 +13,8 @@ android {
         applicationId = "app.opass.ccip"
         minSdk = 24
         targetSdk = 37
-        versionCode = 63
-        versionName = "3.9.3"
+        versionCode = 64
+        versionName = "4.0.0"
 
         manifestPlaceholders["manifestApplicationId"] = "$applicationId"
     }
