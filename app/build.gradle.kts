@@ -12,7 +12,7 @@ android {
     defaultConfig {
         applicationId = "app.opass.ccip"
         minSdk = 24
-        targetSdk = 36
+        targetSdk = 37
         versionCode = 63
         versionName = "3.9.3"
 
