@@ -1,20 +1,20 @@
 plugins {
     id("com.android.application")
-    id("org.jetbrains.kotlin.android")
     id("com.google.gms.google-services")
 }
 
 android {
     namespace = "app.opass.ccip"
+    buildToolsVersion = "37.0.0"
     compileSdk = 37
-    compileSdkMinor = 1
+    compileSdkMinor = 2
 
     defaultConfig {
         applicationId = "app.opass.ccip"
         minSdk = 24
-        targetSdk = 36
-        versionCode = 63
-        versionName = "3.9.3"
+        targetSdk = 37
+        versionCode = 64
+        versionName = "4.0.0"
 
         manifestPlaceholders["manifestApplicationId"] = "$applicationId"
     }
@@ -96,8 +96,8 @@ dependencies {
     implementation(libs.squareup.retrofit)
     implementation(libs.squareup.converter.gson)
 
-    // OneSignal
-    implementation(libs.onesignal)
+    implementation(libs.google.firebase.messaging)
+    testImplementation(libs.junit)
 
     // Zxing
     implementation(libs.zxing.android.embedded)
